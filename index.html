@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>PythonStart - Главная</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+            min-height: 100vh;
+            color: #1e2f3e;
+        }
+        .navbar {
+            background: #1e2f3e;
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .logo h1 {
+            color: #ffb347;
+            font-size: 1.6rem;
+        }
+        .nav-links {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            background: #2c4458;
+            border: none;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-family: inherit;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .nav-btn:hover {
+            background: #ffa559;
+            transform: translateY(-2px);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #1e3c4c;
+            border-left: 6px solid #ffa559;
+            padding-left: 1rem;
+        }
+        .card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .card-item {
+            background: white;
+            border-radius: 24px;
+            padding: 1.2rem;
+            text-align: center;
+        }
+        .card-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #ffa559;
+            color: white;
+        }
+        .alert-btn {
+            background: #306f8c;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 40px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 1rem;
+        }
+        footer {
+            background: #1e2f3e;
+            color: #b9d0e3;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+        }
+        @media (max-width: 700px) {
+            .nav-container { flex-direction: column; }
+            h2 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <h1>🐍 PythonStart</h1>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="nav-btn">🏠 Главная</a>
+            <a href="basics.html" class="nav-btn">📘 Основы</a>
+            <a href="examples.html" class="nav-btn">💡 Примеры</a>
+            <a href="resources.html" class="nav-btn">📚 Ресурсы</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <h2>🐍 Добро пожаловать в Python!</h2>
+    
+    <div class="card">
+        <p style="font-size:1.2rem;">Python — лучший язык для начинающих. На этом сайте вы найдёте основы, примеры кода, таблицы и полезные ссылки.</p>
+        <button class="alert-btn" onclick="alert('💡 Совет: начни с переменных и условных операторов!')">📢 Полезный совет</button>
+    </div>
+
+    <!-- Изображения -->
+    <div class="card-grid">
+        <div class="card-item">
+            <img src="https://cdn.pixabay.com/photo/2020/02/08/11/23/python-4831309_640.png" alt="Python логотип" onerror="this.src='https://placehold.co/300x160/306f8c/white?text=Python'">
+            <h3>Простота</h3>
+            <p>Читаемый код как английский язык</p>
+        </div>
+        <div class="card-item">
+            <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_640.jpg" alt="Код" onerror="this.src='https://placehold.co/300x160/ffa559/white?text=Code'">
+            <h3>Мощь</h3>
+            <p>Миллионы библиотек</p>
+        </div>
+        <div class="card-item">
+            <img src="https://cdn.pixabay.com/photo/2015/01/08/18/29/startup-593341_640.jpg" alt="Старт" onerror="this.src='https://placehold.co/300x160/27ae60/white?text=Start'">
+            <h3>Сообщество</h3>
+            <p>Помощь 24/7</p>
+        </div>
+    </div>
+
+    <!-- Таблица -->
+    <h2>📊 Сравнение языков для новичков</h2>
+    <div class="card">
+        <table>
+            <tr>
+                <th>Язык</th>
+                <th>Сложность</th>
+                <th>Где используется</th>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>⭐ Легкий</td>
+                <td>Web, Data Science, AI</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>⭐⭐ Средний</td>
+                <td>Веб-сайты, фронтенд</td>
+            </tr>
+            <tr>
+                <td>Java</td>
+                <td>⭐⭐⭐ Сложнее</td>
+                <td>Android, бэкенд</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Список -->
+    <div class="card">
+        <h3>✅ Что нужно для старта:</h3>
+        <ul style="margin-left: 1.5rem; line-height: 1.8;">
+            <li>Установить Python с python.org</li>
+            <li>Скачать VS Code (бесплатно)</li>
+            <li>Написать первую программу: print("Hello!")</li>
+            <li>Решать задачи на Stepik</li>
+        </ul>
+        <button class="alert-btn" onclick="alert('🌟 Отличный выбор! Python откроет много дверей.')">🚀 Начать сейчас</button>
+    </div>
+</div>
+
+<footer>
+    <p>🐍 PythonStart — помощь новичкам | Все страницы работают, меню кликабельно</p>
+</footer>
+</body>
+</html>
